@@ -1,12 +1,12 @@
 # Prompts y resultados — Colorfly Studio
 
-Registro de mensajes reales del proceso con asistencia de IA. Se conservan los pedidos tal como fueron escritos; las explicaciones de resultados son resúmenes. No se atribuyen a la IA instrucciones que no constan en la conversación.
+Registro de pedidos reales realizados durante el desarrollo con asistencia de inteligencia artificial (IA). Se corrigieron la ortografía y la puntuación para facilitar la lectura, conservando el sentido de cada pedido. Las versiones revisadas no son transcripciones literales; las explicaciones de los resultados son resúmenes.
 
 ## 1. Bloquear colores
 
-**Pedido:**
+**Pedido revisado:**
 
-> empezemos por eso bloquear colores , si no me equivoco hay una seccion de css o dom que nos permite hacer erso no ?
+> Empecemos por bloquear colores. Si no me equivoco, hay una sección de CSS o del DOM que nos permite hacer eso, ¿no?
 
 **Resultado actual:** cada tarjeta tiene un botón que modifica la propiedad `bloqueado` y actualiza la presentación mediante el DOM. Al generar otra paleta se conservan los bloqueados que entran en el tamaño elegido.
 
@@ -14,9 +14,9 @@ Registro de mensajes reales del proceso con asistencia de IA. Se conservan los p
 
 ## 2. Mover el color elegido al primer espacio
 
-**Pedido:**
+**Pedido revisado:**
 
-> quiero tambienq ue el que bloquiemos pase al primer espacio es eso posible ? me puedes explicar como lo harias
+> Quiero también que el color que bloqueemos pase al primer espacio. ¿Es eso posible? ¿Me podés explicar cómo lo harías?
 
 **Resultado actual:** el color recién bloqueado se retira con `splice` y se agrega al comienzo con `unshift`. Al liberarlo, los que siguen bloqueados quedan primero.
 
@@ -24,9 +24,9 @@ Registro de mensajes reales del proceso con asistencia de IA. Se conservan los p
 
 ## 3. Guardar y copiar
 
-**Pedido:**
+**Pedido revisado:**
 
-> nos falta el guardar paleta , y copiar cada color o la paleta completa de colores seleccionado
+> Nos falta agregar la opción «Guardar paleta» y permitir copiar cada color o la paleta completa de colores seleccionados.
 
 **Resultado actual:** guardado con nombre opcional en `localStorage`, recuperación y eliminación, copia individual y de la paleta completa en HEX/HSL, con alternativa manual si falla la copia automática.
 
@@ -34,19 +34,23 @@ Registro de mensajes reales del proceso con asistencia de IA. Se conservan los p
 
 ## 4. Documentar el trabajo
 
-**Pedido:**
+**Pedido revisado:**
 
-> despues quiero que me ayudaes a hacer la pagina de git , tanto para subir el archivo como para hacer la descripcion con indice y guias paso a paso de lo que hicimos
+> Después quiero que me ayudes a preparar la página del proyecto en GitHub, tanto para subir los archivos como para agregar una descripción con índice y guías paso a paso de lo que hicimos.
 
-**Resultado actual:** `README.md` con descripción, índice, guía de uso, explicación de la implementación e instrucciones para GitHub y GitHub Pages. La preparación local no equivale a una publicación realizada.
+**Resultado actual:** `README.md` con descripción, índice, guía de uso, explicación de la implementación e instrucciones para GitHub y GitHub Pages. El repositorio y la demo están publicados.
 
 ## 5. Mejoras, decisiones, pie y demo
 
-**Pedido:**
+**Pedido revisado:**
 
-> agreguemos un apartado de posibles mehjores y uno de desiciones tecnicas y ahora revisamos la pagina de henry a ver si falta algo , ademnas de mejhorar el fooder , y agregar una demo en vivo de la pagina
+> Agreguemos un apartado de posibles mejoras y otro de decisiones técnicas. Después revisemos la página de Henry para ver si falta algo. Además, mejoremos el pie de página y agreguemos una demo en vivo de la aplicación.
 
-**Resultado implementado:** apartados de decisiones técnicas y posibles mejoras, revisión contra la rúbrica, y pie con identidad del proyecto, autor, tecnologías y enlaces internos. La [demo pública](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/) fue publicada y verificada.
+**Resultado implementado:** apartados de decisiones técnicas y posibles mejoras, revisión de la rúbrica y pie de página con la identidad del proyecto, autor, tecnologías y enlaces internos. La [demo pública](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/) fue publicada y verificada.
+
+## Capturas del intercambio con la IA
+
+**Pendiente de incorporar:** capturas reales de los mensajes y las respuestas de este chat, para respaldar el registro de prompts. Las imágenes de la sección siguiente muestran los resultados de la aplicación; no son capturas de la conversación.
 
 ## Evidencia visual de los resultados
 
