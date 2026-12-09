@@ -36,7 +36,7 @@ Registro de pedidos reales realizados durante el desarrollo con asistencia de in
 
 **Pedido revisado:**
 
-> Después quiero que me ayudes a preparar la página del proyecto en GitHub, tanto para subir los archivos como para agregar una descripción con índice y guías paso a paso de lo que hicimos.
+> quiero que me ayudes a ordenar la pagina de README.MD para que lusca mejor y sea mas atractiva a la vista.
 
 **Resultado actual:** `README.md` con descripción, índice, guía de uso, explicación de la implementación e instrucciones para GitHub y GitHub Pages. El repositorio y la demo están publicados.
 
@@ -44,7 +44,7 @@ Registro de pedidos reales realizados durante el desarrollo con asistencia de in
 
 **Pedido revisado:**
 
-> Agreguemos un apartado de posibles mejoras y otro de decisiones técnicas. Después revisemos la página de Henry para ver si falta algo. Además, mejoremos el pie de página y agreguemos una demo en vivo de la aplicación.
+> Agreguemos un apartado de posibles mejoras y otro de decisiones técnicas.  Además agreguemos una demo en vivo de la aplicación.
 
 **Resultado implementado:** apartados de decisiones técnicas y posibles mejoras, revisión de la rúbrica y pie de página con la identidad del proyecto, autor, tecnologías y enlaces internos. La [demo pública](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/) fue publicada y verificada.
 
