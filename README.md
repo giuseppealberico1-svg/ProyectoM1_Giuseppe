@@ -50,7 +50,7 @@ Descargá el proyecto y abrí `Desarrollo/index.html`. No requiere instalar depe
 
 ## Vista previa
 
-![Paleta con primer color bloqueado y guardado local](./Documentación/capturas/01-paleta-bloqueada-guardada.jpg)
+https://github.com/user-attachments/assets/2bb0c09f-a0d4-46b8-ae06-f0526a755713
 
 ## Autor
 
