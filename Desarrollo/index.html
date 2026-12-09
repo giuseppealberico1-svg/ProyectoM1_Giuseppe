@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Generá paletas de 6, 8 o 9 colores y consultá sus códigos HSL y HEX con Colorfly Studio.">
+  <title>Colorfly | Generador de paletas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+  <header id="inicio" class="encabezado">
+    <p class="marca"><span class="simbolo" aria-hidden="true"></span>Colorfly Studio</p>
+    <div class="presentacion">
+      <div>
+        <p class="antetitulo">Tu espacio de inspiración</p>
+        <h1>Generador de paletas</h1>
+      </div>
+      <p class="introduccion">Explorá nuevas combinaciones y encontrá los colores de tu próxima idea.</p>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="panel-controles" aria-labelledby="opciones-titulo">
+      <div class="titulo-controles">
+        <h2 id="opciones-titulo">Creá tu combinación</h2>
+        <p>Elegí las opciones y dejá que aparezca una nueva idea.</p>
+      </div>
+      <form id="controles">
+        <div class="campo">
+          <label for="cantidad">Cantidad de colores</label>
+          <select id="cantidad" name="cantidad">
+            <option value="6">6 colores</option>
+            <option value="8">8 colores</option>
+            <option value="9">9 colores</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="formato">Formato de los códigos</label>
+          <select id="formato" name="formato">
+            <option value="hsl">HSL</option>
+            <option value="hex">HEX</option>
+          </select>
+        </div>
+        <button class="boton-principal" type="submit">Generar paleta</button>
+      </form>
+    </section>
+    <section id="generador" class="resultado" aria-labelledby="paleta-titulo">
+      <div class="cabecera-paleta">
+        <h2 id="paleta-titulo">Tu paleta</h2>
+        <p id="estado" role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <div class="acciones-paleta">
+        <div class="campo nombre-paleta">
+          <label for="nombre-paleta">Nombre de la paleta (opcional)</label>
+          <input id="nombre-paleta" type="text" maxlength="60" placeholder="Por ejemplo: Atardecer">
+        </div>
+        <button id="guardar-paleta" class="boton-principal" type="button">Guardar paleta</button>
+        <button id="copiar-paleta" class="boton-secundario" type="button">Copiar paleta completa</button>
+      </div>
+      <div id="copia-manual" class="copia-manual" hidden>
+        <label for="texto-copia">Seleccioná los códigos y presioná Ctrl+C o usá la opción Copiar de tu dispositivo.</label>
+        <textarea id="texto-copia" rows="4" readonly></textarea>
+        <button id="cerrar-copia" class="boton-secundario" type="button">Cerrar</button>
+      </div>
+      <div id="paleta" class="paleta"></div>
+      <p class="ayuda">Copiá cada color desde su tarjeta o la paleta completa, en el formato y orden que ves en pantalla.</p>
+      <p class="ayuda">El último color que bloquees pasa al primer espacio. Los demás bloqueados quedan a continuación y se conservan al generar nuevas combinaciones. Volvé a presionar Bloquear para liberarlos. Cambiar el formato conserva los colores y sus bloqueos.</p>
+      <p class="ayuda">Si reducís la cantidad, se eliminan las últimas tarjetas, aunque estén bloqueadas. Guardá la paleta para recuperar también sus bloqueos cuando vuelvas.</p>
+    </section>
+    <section id="guardadas" class="resultado" aria-labelledby="guardadas-titulo">
+      <h2 id="guardadas-titulo">Paletas guardadas</h2>
+      <p class="ayuda">Se guardan en este navegador. Al cargar una paleta recuperás sus colores, su formato y sus bloqueos.</p>
+      <p id="sin-guardadas" class="ayuda">Todavía no guardaste ninguna paleta.</p>
+      <ul id="paletas-guardadas" class="paletas-guardadas"></ul>
+    </section>
+  </main>
+  <footer class="pie" aria-label="Acerca del proyecto">
+    <div class="pie-contenido">
+      <div class="pie-marca">
+        <p class="marca"><span class="simbolo" aria-hidden="true"></span>Colorfly Studio</p>
+        <p class="pie-descripcion">Una combinación puede ser el comienzo de tu próxima idea.</p>
+        <nav class="pie-enlaces" aria-label="Navegación del pie de página">
+          <a href="#generador">Crear una paleta</a>
+          <a href="#guardadas">Mis paletas</a>
+          <a href="https://github.com/giuseppealberico1-svg/ProyectoM1_Giuseppe/blob/main/Documentaci%C3%B3n/README.md">Documentación</a>
+        </nav>
+      </div>
+      <div class="autor">
+        <img class="foto-autor" src="./img/giuseppe-sin-fondo.png"
+             alt="Giuseppe con traje y corbata, saludando con el pulgar arriba."
+             width="1575" height="998" loading="lazy">
+        <div>
+          <p class="autor-nombre">Página creada por Giuseppe</p>
+          <p class="autor-detalle">Proyecto integrador · Henry M1</p>
+          <p class="autor-detalle">HTML · CSS · JavaScript</p>
+        </div>
+      </div>
+    </div>
+    <div class="pie-base">
+      <small>© 2026 Giuseppe · Hecho para aprender y crear.</small>
+      <a href="#inicio">Volver al inicio ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
