@@ -50,7 +50,11 @@ Registro de pedidos reales realizados durante el desarrollo con asistencia de in
 
 ## Capturas del intercambio con la IA
 
-**Pendiente de incorporar:** capturas reales de los mensajes y las respuestas de este chat, para respaldar el registro de prompts. Las imágenes de la sección siguiente muestran los resultados de la aplicación; no son capturas de la conversación.
+<img width="886" height="586" alt="image" src="https://github.com/user-attachments/assets/1c499313-a915-4bf0-86ff-f9fb06d92fdc" />
+<img width="771" height="631" alt="image" src="https://github.com/user-attachments/assets/05f576f7-958b-4c92-8079-e65689f290f1" />
+<img width="838" height="442" alt="image" src="https://github.com/user-attachments/assets/caf00544-328b-4aa4-88e2-3d4ae0916877" />
+<img width="816" height="543" alt="image" src="https://github.com/user-attachments/assets/2a402703-f572-4112-b528-1265d79405b1" />
+
 
 ## Evidencia visual de los resultados
 
