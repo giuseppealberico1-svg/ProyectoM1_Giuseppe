@@ -46,7 +46,7 @@ Registro de mensajes reales del proceso con asistencia de IA. Se conservan los p
 
 > agreguemos un apartado de posibles mehjores y uno de desiciones tecnicas y ahora revisamos la pagina de henry a ver si falta algo , ademnas de mejhorar el fooder , y agregar una demo en vivo de la pagina
 
-**Resultado preparado:** apartados de decisiones técnicas y posibles mejoras, revisión contra la rúbrica, y pie con identidad del proyecto, autor, tecnologías y enlaces internos. La demo pública requiere completar el despliegue y verificar su URL.
+**Resultado implementado:** apartados de decisiones técnicas y posibles mejoras, revisión contra la rúbrica, y pie con identidad del proyecto, autor, tecnologías y enlaces internos. La [demo pública](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/) fue publicada y verificada.
 
 ## Evidencia visual de los resultados
 
@@ -66,4 +66,10 @@ Se probó además que la misma combinación se recupera después de recargar y q
 
 ![Pie adaptado a una pantalla angosta, sin desbordamiento horizontal](./capturas/03-pie-movil.jpg)
 
-Queda pendiente agregar la evidencia de la demo pública después del despliegue. Las capturas locales no se presentan como prueba de una publicación terminada.
+### Demo pública
+
+[Visitar la aplicación publicada](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/). La captura siguiente corresponde a esa demo, verificada en Brave con estilos, imagen, generación y pegado real de códigos. La captura muestra el contenido de la página; el enlace anterior identifica su dirección.
+
+![Aplicación publicada en GitHub Pages](./capturas/04-demo-publica.jpg)
+
+Las capturas anteriores corresponden a la prueba local y están identificadas por separado.

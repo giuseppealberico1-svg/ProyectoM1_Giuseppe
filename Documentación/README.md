@@ -24,7 +24,9 @@ Proyecto de práctica de Giuseppe para integrar HTML, CSS y JavaScript en el con
 
 ## Demo en vivo
 
-**Estado: pendiente de publicación en GitHub Pages.** El enlace público se agregará aquí después de comprobar que funciona. Mientras tanto, podés probar la aplicación abriendo `index.html` o siguiendo [Cómo abrirlo](#cómo-abrirlo).
+**[Abrir la demo en vivo de Colorfly Studio](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/)**
+
+Publicada en GitHub Pages y verificada en Brave el 9 de diciembre de 2026. Se comprobó la carga de estilos e imagen, la generación de colores, el foco con teclado y la copia mediante pegado real en la demo pública. Para ejecutarla localmente, consultá [Cómo abrirlo](#cómo-abrirlo).
 
 La demo y el repositorio tendrán enlaces diferentes: la demo permite usar la página y el repositorio permite consultar el código y esta guía.
 
@@ -240,8 +242,8 @@ Comparación con la [rúbrica FE Color Palette](https://drive.google.com/file/d/
 | Requisito | Estado y evidencia |
 | --- | --- |
 | Estructura clara | Archivos separados para HTML, CSS y JavaScript, más imagen y documentación. |
-| Repositorio y commits descriptivos | Repositorio público creado. Falta subir los archivos con mensajes descriptivos; no se inventará un historial anterior. |
-| Despliegue en GitHub Pages | Pendiente de publicar y verificar la demo pública. |
+| Repositorio y commits descriptivos | Repositorio público con código y documentación separados e historial de commits descriptivos de la publicación. No se reconstruyó un historial ficticio del desarrollo previo. |
+| Despliegue en GitHub Pages | Demo pública desplegada y verificada: [abrir aplicación](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/). |
 | HTML semántico | `header`, un `main`, `section`, tarjetas `article`, `nav` en el pie y `footer`. |
 | CSS coherente | Variables, Grid, Flexbox y reglas para distintos anchos. Revisado en Brave, incluido el pie a 390 píxeles de viewport. |
 | Colores aleatorios HSL y formato adicional | HSL y HEX del mismo color; conversión y cambio de formato implementados. |
@@ -264,8 +266,8 @@ Antes de entregar, realizá estas comprobaciones en la página:
 - [x] Copiar un color envía su código correcto al portapapeles.
 - [x] Copiar la paleta envía todos los códigos al portapapeles en el orden visible.
 - [x] Guardar, recargar y cargar recupera colores, formato y bloqueos.
-- [ ] Eliminar quita la paleta también después de recargar.
-- [ ] Los controles se pueden usar con el teclado y se ven bien en una pantalla angosta.
+- [x] Eliminar quita la paleta también después de recargar.
+- [x] Se verificó el avance del foco con Tab y su contorno visible, y se revisó el pie en una pantalla angosta sin desbordamiento horizontal.
 
 ## Subir el proyecto a GitHub
 
@@ -293,7 +295,7 @@ Después de subir los archivos:
 
 Referencias: [configurar la fuente de publicación](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) y [crear un sitio con GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 
-**Estado:** repositorio creado. Subida y publicación pendientes de verificación; la dirección de la demo se agrega después de publicar.
+**Estado:** código y documentación publicados. GitHub Pages configurado desde `main` y `/(root)`. [Demo verificada](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/). La entrada de la raíz dirige a `Desarrollo/` para conservar la estructura solicitada por Henry.
 
 ## Problemas frecuentes
 
