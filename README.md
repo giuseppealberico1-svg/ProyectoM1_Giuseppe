@@ -4,7 +4,9 @@ Página creada por **Giuseppe** con HTML, CSS y JavaScript. Generá paletas de 6
 
 ## Demo en vivo
 
-**Publicación en preparación.** Se agregará el enlace después de comprobar el despliegue en GitHub Pages.
+**[Abrir Colorfly Studio en vivo](https://giuseppealberico1-svg.github.io/ProyectoM1_Giuseppe/)**
+
+Demo publicada en GitHub Pages. Generación, estilos, imagen y copia mediante pegado real verificados en Brave el 9 de diciembre de 2026.
 
 ## Índice de la documentación
 
